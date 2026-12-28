@@ -1,0 +1,20 @@
+{
+  "n": 82,
+  "positive": 41,
+  "negative": 41,
+  "threshold": 0.9897906184196472,
+  "fraud_f1": 0.21739130434782608,
+  "precision": 1.0,
+  "recall": 0.12195121951219512,
+  "pr_auc": 0.9369125680961948,
+  "tn_fp_fn_tp": [
+    41,
+    0,
+    36,
+    5
+  ],
+  "input_policy": "head_tail: first 255 and last 255 content tokens, with CLS SEP",
+  "model": "original seed42 checkpoint",
+  "dataset": "user-supplied balanced 2025-2026 82 rows",
+  "warning": "Source labels are based on user-provided evidence notes and are not independently audited here; mixed format recruitment messages vs job listings."
+}

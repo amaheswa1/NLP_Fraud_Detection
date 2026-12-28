@@ -1,0 +1,8 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.joblib
+data/fake_job_postings.csv
+results/seed*/
+results/*.csv
+results/*.json
